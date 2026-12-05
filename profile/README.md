@@ -1,6 +1,6 @@
 # Eurodesign CJSC
 
-**Technology. Engineering. Reliability.**
+**Leading IT for Leading Businesses**
 
 [English](#english) · [Русский](#русский)
 
@@ -14,7 +14,7 @@ Our engineering workspace supports software development, technical documentation
 - IT infrastructure and integration
 - Software engineering and technical standards
 
-**Website:** [eurodesign.az](https://eurodesign.az/)
+**Website:** [edt.az](https://edt.az/) · [LinkedIn](https://www.linkedin.com/company/ed-az/)
 
 ## Русский
 
@@ -26,7 +26,7 @@ Our engineering workspace supports software development, technical documentation
 - ИТ-инфраструктура и интеграция
 - Разработка ПО и технические стандарты
 
-**Сайт:** [eurodesign.az](https://eurodesign.az/)
+**Сайт:** [edt.az](https://edt.az/) · [LinkedIn](https://www.linkedin.com/company/ed-az/)
 
 ---
 
